@@ -1,0 +1,40 @@
+Data loaded Successfully :
+                                               title  ... label
+0   Donald Trump Sends Out Embarrassing New Year’...  ...     0
+1   Drunk Bragging Trump Staffer Started Russian ...  ...     0
+2   Sheriff David Clarke Becomes An Internet Joke...  ...     0
+3   Trump Is So Obsessed He Even Has Obama’s Name...  ...     0
+4   Pope Francis Just Called Out Donald Trump Dur...  ...     0
+
+[5 rows x 5 columns]
+(44898, 5)
+Null Values in Data:
+ title      0
+text       0
+subject    0
+date       0
+label      0
+dtype: int64
+(44898, 5)
+                                               title  ...                                            content
+0   Donald Trump Sends Out Embarrassing New Year’...  ...   Donald Trump Sends Out Embarrassing New Year’...
+1   Drunk Bragging Trump Staffer Started Russian ...  ...   Drunk Bragging Trump Staffer Started Russian ...
+2   Sheriff David Clarke Becomes An Internet Joke...  ...   Sheriff David Clarke Becomes An Internet Joke...
+3   Trump Is So Obsessed He Even Has Obama’s Name...  ...   Trump Is So Obsessed He Even Has Obama’s Name...
+4   Pope Francis Just Called Out Donald Trump Dur...  ...   Pope Francis Just Called Out Donald Trump Dur...
+
+[5 rows x 6 columns]
+LogisticRegression Result  :
+LogisticRegression Accuracy is : 98.22263797942001
+LogisticRegression Confusion Matrix : [[11507   234]
+ [  165 10543]]
+DecisionTree Classifier Result :
+DecisionTree Classifier Accuracy is : 99.527818611074
+DecisionTree Classifier Confusion Matrix : [[11665    76]
+ [   30 10678]]
+Hard Voting Accuracy : 99.04227359793309
+Hard Voting Confusion Matrix : [[11712    29]
+ [  186 10522]]
+Soft Voting Accuracy : 99.55454585950376
+Soft Voting Confusion Matrix : [[11667    74]
+ [   26 10682]]
